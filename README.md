@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:3/12/2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,10 +18,152 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+~~~
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Calculator</title>
 
+<style>
+body {
+    background: #222;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
 
+.calculator {
+    background: #333;
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+}
 
+#display {
+    width: 100%;
+    height: 65px;
+    border: none;
+    background: #eee;
+    border-radius: 10px;
+    font-size: 30px;
+    text-align: right;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+    background: #555;
+    color: white;
+}
+
+.operator {
+    background: orange;
+}
+
+.clear {
+    background: #e74c3c;
+}
+
+.equal {
+    background: green;
+}
+</style>
+</head>
+
+<body>
+
+<div class="calculator">
+
+<h2 style="color:white;text-align:center;">
+Calculator
+</h2>
+
+<input type="text" id="display" readonly>
+
+<div class="buttons">
+
+<button class="clear" onclick="clearDisplay()">AC</button>
+<button onclick="deleteLast()">DEL</button>
+<button class="operator" onclick="addValue('%')">%</button>
+<button class="operator" onclick="addValue('/')">÷</button>
+
+<button onclick="addValue('7')">7</button>
+<button onclick="addValue('8')">8</button>
+<button onclick="addValue('9')">9</button>
+<button class="operator" onclick="addValue('*')">×</button>
+
+<button onclick="addValue('4')">4</button>
+<button onclick="addValue('5')">5</button>
+<button onclick="addValue('6')">6</button>
+<button class="operator" onclick="addValue('-')">−</button>
+
+<button onclick="addValue('1')">1</button>
+<button onclick="addValue('2')">2</button>
+<button onclick="addValue('3')">3</button>
+<button class="operator" onclick="addValue('+')">+</button>
+
+<button onclick="addValue('00')">00</button>
+<button onclick="addValue('0')">0</button>
+<button onclick="addValue('.')">.</button>
+<button class="equal" onclick="calculate()">=</button>
+
+</div>
+</div>
+
+<script>
+
+function addValue(value) {
+    document.getElementById("display").value += value;
+}
+
+function clearDisplay() {
+    document.getElementById("display").value = "";
+}
+
+function deleteLast() {
+    let display = document.getElementById("display");
+    display.value = display.value.slice(0, -1);
+}
+
+function calculate() {
+    let display = document.getElementById("display");
+
+    try {
+        if (!/^[0-9+\-*/%.() ]+$/.test(display.value)) {
+            throw new Error();
+        }
+        display.value = Function('"use strict"; return (' + display.value + ')')();
+        if (!Number.isFinite(Number(display.value))) {
+            display.value = "Error";
+        }
+    }
+    catch {
+        display.value = "Error";
+    }
+}
+
+</script>
+
+</body>
+</html>
+~~~
 ## OUTPUT
+
+[alt text](<Screenshot 2026-12-03 172901.png>)# OUTPUT
 
 
 ## RESULT
