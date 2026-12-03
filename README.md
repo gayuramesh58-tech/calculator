@@ -163,7 +163,9 @@ function calculate() {
 ~~~
 ## OUTPUT
 
-<img width="377" height="510" alt="Screenshot 2026-12-03 172901" src="https://github.com/user-attachments/assets/7177ef5c-f77b-45d0-8938-9ed63e0e465d" />
+
+<img width="372" height="515" alt="Screenshot 2026-12-03 174708" src="https://github.com/user-attachments/assets/21477384-c4e1-49f4-8928-2c97a0c15a5a" />
+<img width="332" height="511" alt="Screenshot 2026-12-03 174838" src="https://github.com/user-attachments/assets/a6413878-b359-4885-aefa-9785c2694868" />
 
 
 
