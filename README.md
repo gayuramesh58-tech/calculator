@@ -163,7 +163,8 @@ function calculate() {
 ~~~
 ## OUTPUT
 
-[alt text](<Screenshot 2026-12-03 172901.png>)# OUTPUT
+<img width="377" height="510" alt="Screenshot 2026-12-03 172901" src="https://github.com/user-attachments/assets/7177ef5c-f77b-45d0-8938-9ed63e0e465d" />
+
 
 
 ## RESULT
